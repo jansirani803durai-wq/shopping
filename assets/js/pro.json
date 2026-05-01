@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Cream Luxe Finish",
+    "desc": "Classic nude shade with creamy hydration.",
+    "price": "₹749",
+    "rating": "4.8",
+    "image": "assets/images/stick6.png"
+  },
+  {
+    "title": "Satin Glow",
+    "desc": "Rich plum tone satin finish.",
+    "price": "₹799",
+    "rating": "4.8",
+    "image": "assets/images/stick2.jpg"
+  },
+  {
+    "title": "Silk Luxe Formula",
+    "desc": "Soft pink everyday elegance.",
+    "price": "₹749",
+    "rating": "4.8",
+    "image": "assets/images/stick7.png"
+  },
+  {
+    "title": "Soft Matte Finish",
+    "desc": "Lightweight matte coral shade.",
+    "price": "₹799",
+    "rating": "4.8",
+    "image": "assets/images/stick4.jpg"
+  },
+  {
+    "title": "Velvet Intense",
+    "desc": "Deep wine long lasting.",
+    "price": "₹849",
+    "rating": "4.8",
+    "image": "assets/images/stick5.jpg"
+  }
+]

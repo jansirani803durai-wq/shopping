@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "Cream Luxe Finish - Lipstick",
+    "shade": "Rose Blush",
+    "price": 749,
+    "image": "https://via.placeholder.com/80",
+    "quantity": 1
+  },
+  {
+    "id": 2,
+    "name": "Cream Luxe Finish - Lipstick",
+    "shade": "Ruby Desire",
+    "price": 749,
+    "image": "https://via.placeholder.com/80",
+    "quantity": 1
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "img": "assets/images/eyeliner.webp",
+    "name": "Lakme",
+    "desc": "Eye Makeup Set",
+    "rating": "4.8 (214 Reviews)",
+    "price": 799
+  },
+  {
+    "img": "assets/images/shopping (1).webp",
+    "name": "Lakme",
+    "desc": "Eye Cream",
+    "rating": "4.8",
+    "price": 749
+  },
+  {
+    "img": "assets/images/shopping (2).webp",
+    "name": "Mars",
+    "desc": "Waterproof Makeup",
+    "rating": "4.8",
+    "price": 799
+  },
+  {
+    "img": "assets/images/shopping (3).webp",
+    "name": "Velvet Intense",
+    "desc": "Under Eye Patches",
+    "rating": "4.8",
+    "price": 849
+  },
+  {
+    "img": "assets/images/shopping (4).webp",
+    "name": "Nykaa",
+    "desc": "Eyeshadow Palette",
+    "rating": "4.8",
+    "price": 799
+  }
+]
+

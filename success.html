@@ -1,0 +1,242 @@
+<!-- SLIDER -->
+  <div class="max-w-[1200px] mx-auto px-2 
+            pt-[250px] sm:pt-[300px] md:pt-[250px] lg:pt-[200px] rounded-2xl">
+
+  <div class="relative w-full 
+  h-[250px] sm:h-[320px] md:h-[400px] lg:h-[450px] 
+  rounded-2xl overflow-hidden">
+
+    <!-- SLIDES -->
+    <div id="slider" class="flex h-full transition-transform duration-700 ease-in-out">
+
+      <!-- SLIDE 1 -->
+      <div class="w-full h-full flex-shrink-0 relative">
+
+        <img src="assets/images/header1.png"
+        class="w-full h-full object-cover 
+        object-[center_30%] sm:object-[center_35%] md:object-[center_20%]">
+        <!-- Shop Now -->
+       <div class="absolute 
+          left-[80px] sm:left-[120px] md:left-[160px] 
+          bottom-[10px] md:bottom-[40px]">
+
+          <button class="slide-btn 
+          opacity-0 translate-x-[-60px] 
+          transition duration-700 ease-out
+          bg-[#F72585] text-white 
+          px-12 md:px-16 py-2 md:py-2.5
+          rounded-full shadow-lg 
+          text-sm md:text-base font-medium">
+            Shop Now
+          </button>
+        </div>
+
+        <!-- Flash Tag -->
+        <div class="absolute right-6 sm:right-12 top-4">
+          <div class="relative bg-[#F72585] text-white px-5 py-4 rounded-lg text-center shadow-lg">
+
+            <div class="absolute -top-3 left-1/2 -translate-x-1/2 
+              w-0 h-0 border-l-[12px] border-r-[12px] border-b-[14px] 
+              border-l-transparent border-r-transparent border-b-[#F72585]"></div>
+
+            <div class="absolute top-1 left-1/2 -translate-x-1/2 
+              w-3 h-3 bg-white rounded-full"></div>
+
+            <p class="text-sm md:text-base">Flash Sale</p>
+            <p class="text-xl md:text-2xl font-bold">50%</p>
+            <p class="text-sm md:text-base">Off</p>
+
+          </div>
+        </div>
+
+      </div> <!-- ✅ CLOSE SLIDE 1 -->
+
+
+      <!-- SLIDE 2 -->
+      <div class="w-full h-full flex-shrink-0 relative">
+
+        <img src="assets/images/header2.png"
+          class="w-full h-full object-cover object-[center_30%] sm:object-[center_35%] md:object-[center_20%]">
+
+       <div class="absolute left-[120px] sm:left-[220px] bottom-[10px] md:bottom-[30px]">
+          <button class="slide-btn 
+            translate-x-[-60px] 
+            transition duration-700 ease-out
+            bg-[#F72585] text-white 
+            px-12 md:px-16 py-2 md:py-2.5
+            rounded-full shadow-lg 
+            text-sm md:text-base font-medium">
+              Shop Now
+          </button>
+        </div>
+
+      </div>
+
+
+      <!-- SLIDE 3 -->
+      <div class="w-full h-full flex-shrink-0 relative">
+
+        <img src="assets/images/header3.png"
+          class="w-full h-full object-cover  object-[center_20%]">
+
+      <div class="absolute 
+        left-[120px] sm:left-[150px] md:left-[200px] 
+        bottom-[10px] md:bottom-[40px]">
+
+        <button class="slide-btn 
+        opacity-0 translate-x-[-60px] 
+        transition duration-700 ease-out
+        bg-[#F72585] text-white 
+        px-12 md:px-16 py-2 md:py-2.5
+        rounded-full shadow-lg 
+        text-sm md:text-base font-medium">
+          Shop Now
+        </button>
+      </div>
+      </div>
+   
+    </div>
+
+    <!-- ARROWS -->
+    <!-- LEFT ARROW -->
+<button id="prev"
+  class="absolute left-4 top-1/2 -translate-y-1/2 
+  w-[42px] h-[42px] 
+  flex items-center justify-center
+  rounded-full 
+  bg-white/80 backdrop-blur-md
+  shadow-md
+  hover:bg-[#F72585] hover:text-white
+  transition duration-300">
+
+  <svg xmlns="http://www.w3.org/2000/svg" 
+    class="w-5 h-5" 
+    fill="none" 
+    viewBox="0 0 24 24" 
+    stroke="currentColor" 
+    stroke-width="2.5">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6" />
+  </svg>
+
+</button>
+
+
+<!-- RIGHT ARROW -->
+<button id="next"
+  class="absolute right-4 top-1/2 -translate-y-1/2 
+  w-[42px] h-[42px] 
+  flex items-center justify-center
+  rounded-full 
+  bg-white/80 backdrop-blur-md
+  shadow-md
+  hover:bg-[#F72585] hover:text-white
+  transition duration-300">
+
+  <svg xmlns="http://www.w3.org/2000/svg" 
+    class="w-5 h-5" 
+    fill="none" 
+    viewBox="0 0 24 24" 
+    stroke="currentColor" 
+    stroke-width="2.5">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M9 6l6 6-6 6" />
+  </svg>
+
+</button>
+
+  </div>
+
+</div>
+
+
+<script>
+const slider = document.getElementById("slider");
+const slides = document.querySelectorAll("#slider > div");
+const next = document.getElementById("next");
+const prev = document.getElementById("prev");
+
+let index = 0;
+
+function showSlide(i) {
+  index = (i + slides.length) % slides.length;
+
+  // Move slider
+  slider.style.transform = `translateX(-${index * 100}%)`;
+
+  // Reset all buttons
+  document.querySelectorAll(".slide-btn").forEach(btn => {
+    btn.classList.remove("opacity-100", "translate-x-0");
+    btn.classList.add("opacity-0", "-translate-x-16");
+  });
+
+  // Show active button
+  const activeBtn = slides[index].querySelector(".slide-btn");
+
+  setTimeout(() => {
+    if (activeBtn) {
+      activeBtn.classList.remove("-translate-x-16");
+      activeBtn.classList.add("opacity-100", "translate-x-0");
+    }
+  }, 300);
+}
+
+
+
+// Buttons
+next.addEventListener("click", () => showSlide(index + 1));
+prev.addEventListener("click", () => showSlide(index - 1));
+
+// Auto slide
+setInterval(() => {
+  showSlide(index + 1);
+}, 4000);
+
+// Initial
+showSlide(0);
+
+
+next.addEventListener("click", () => showSlide(index + 1));
+prev.addEventListener("click", () => showSlide(index - 1));
+
+setInterval(() => {
+  showSlide(index + 1);
+}, 5000);
+
+showSlide(0);
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  const slider = document.getElementById("slider");
+  const slides = document.querySelectorAll("#slider > div");
+  const next = document.getElementById("next");
+  const prev = document.getElementById("prev");
+
+  let index = 0;
+
+  function showSlide(i) {
+    index = (i + slides.length) % slides.length;
+
+    // 🔥 FIX: use % (correct for flex)
+    slider.style.transform = `translateX(-${index * 100}%)`;
+  }
+
+  next.addEventListener("click", () => {
+    showSlide(index + 1);
+  });
+
+  prev.addEventListener("click", () => {
+    showSlide(index - 1);
+  });
+
+  // AUTO SLIDE
+  setInterval(() => {
+    showSlide(index + 1);
+  }, 4000);
+
+  // INITIAL LOAD
+  showSlide(0);
+
+});
+
+
+
+</script>  
